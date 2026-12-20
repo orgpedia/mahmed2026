@@ -2,7 +2,7 @@
  "dept": "mahmed2026",
  "grs": 168,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 168,
   "to_read": 168,
@@ -552,6 +552,20 @@
    "issues": 9,
    "share": 2.4,
    "grs": 4
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 1,
+   "share": 0.6,
+   "grs": 1
+  },
+  "core:text_garbled": {
+   "step": "text_grade",
+   "severity": "warning",
+   "issues": 24,
+   "share": 0.6,
+   "grs": 1
   },
   "core:value_missing": {
    "step": "role_check",
